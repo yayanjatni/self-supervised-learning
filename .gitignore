@@ -1,0 +1,12 @@
+*.pyc
+__pycache__/
+*.pt
+*.pth
+*.pkl
+checkpoints/
+data/
+.DS_Store
+.env
+*.log
+wandb/
+runs/
